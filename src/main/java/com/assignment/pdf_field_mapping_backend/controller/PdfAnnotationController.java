@@ -18,7 +18,6 @@ public class PdfAnnotationController {
 		this.service = service;
 	}
 
-	// Save multiple annotations
 	@PostMapping("/bulk")
 	public ResponseEntity<List<PdfAnnotationMapping>> saveAnnotations(
 			@RequestBody List<PdfAnnotationMapping> annotations) {
@@ -26,7 +25,6 @@ public class PdfAnnotationController {
 		return ResponseEntity.ok(saved);
 	}
 
-	// Fetch annotations for a process & form
 	@PostMapping("/fetch")
 	public ResponseEntity<List<PdfAnnotationMapping>> fetchAnnotations(@RequestBody FetchRequest request) {
 		List<PdfAnnotationMapping> annotations = service.getAnnotationsByProcessAndForm(request.getProcessId(),
@@ -34,7 +32,6 @@ public class PdfAnnotationController {
 		return ResponseEntity.ok(annotations);
 	}
 
-	// DTO for fetch request
 	public static class FetchRequest {
 		private int processId;
 		private int formId;

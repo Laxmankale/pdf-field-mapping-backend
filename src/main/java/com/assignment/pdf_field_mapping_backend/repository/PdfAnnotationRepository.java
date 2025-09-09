@@ -10,5 +10,5 @@ import com.assignment.pdf_field_mapping_backend.entity.PdfAnnotationMapping;
 @Repository
 public interface PdfAnnotationRepository extends JpaRepository<PdfAnnotationMapping, Long> {
 
-    List<PdfAnnotationMapping> findByProcessIdAndFormId(int processId, int formId);
+	List<PdfAnnotationMapping> findByProcessIdAndFormId(int processId, int formId);
 }

@@ -25,7 +25,7 @@ public class PdfAnnotationMapping {
 	private String fieldType;
 
 	@Column(columnDefinition = "json")
-	private String metadata; // store JSON as String
+	private String metadata;
 
 	public Long getId() {
 		return id;
